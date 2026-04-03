@@ -1,0 +1,348 @@
+[[libgiac_julia]]
+arch = "aarch64"
+git-tree-sha1 = "ae654e34a995bea6e818a1e47c8730b15324a22b"
+julia_version = "1.10.0"
+os = "macos"
+
+    [[libgiac_julia.download]]
+    sha256 = "a732d9fc28235491431cea350d23cbaa1102fdae18724feb475f558006f4cb3f"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+git-tree-sha1 = "e3042a4565ab2058f694157514dae0eded060aa7"
+julia_version = "1.11.1"
+os = "macos"
+
+    [[libgiac_julia.download]]
+    sha256 = "ed6bb141aefb566d6e2786077399b8b65e8fa4815f8978175c4566ea3b9c983d"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+git-tree-sha1 = "0b5d2b3892a6a0c993f7551b58c5a2a8362f096d"
+julia_version = "1.12.0"
+os = "macos"
+
+    [[libgiac_julia.download]]
+    sha256 = "39bc3ef3cb8c225c98851334cb3b5c7f8617958d65fe9d75ad3f99932d92e807"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f22c244d98844a178b03092f32bbb97159bb9d95"
+julia_version = "1.10.0"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "61544155a023eb9e5d7dbfd432e07fc6a921485b89595af4305a8c66d5d5366a"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8abdeda1f20b05c9bf32fd1d7e81d54145de4509"
+julia_version = "1.11.1"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "629d835bdcbbb0cb7f0b14284eccaa692f06f05a9d4035be267d67eafd383762"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5d754809afd3ce751a145b4308028cdc96fae2f5"
+julia_version = "1.12.0"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "ece51dc2c6d1e066d8a614e62ccfe525896b72b0aa192ff17edd5b292a300345"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8f8eb77e96aea680b5a688094504dbb655f89751"
+julia_version = "1.10.0"
+libc = "musl"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "b437b400987fca261b74896b83640f1376fdd282c57384a07a6fd4225fe10834"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ff078092a09012e8f0fdf90b5ee31d73590c89f0"
+julia_version = "1.11.1"
+libc = "musl"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "0694f8356faa5920ee27448ab03dca96a85d26b521f54652eae97b6486afa40b"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "668d232298f4891cdd42e342e26dc35645951613"
+julia_version = "1.12.0"
+libc = "musl"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "88eaab3790ca157b3978eb6951b940233853a8489adbb8eff9b200b45fb4bc53"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "aarch64"
+git-tree-sha1 = "58f82780b052b185cc6b233297eb8181f221b210"
+julia_version = "1.12.0"
+os = "freebsd"
+
+    [[libgiac_julia.download]]
+    sha256 = "447f38b0d2d3bb2d70e06953993f1d14b3472c50650e8e4e6c7560f99374fab3"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.aarch64-unknown-freebsd-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "1203dd2aa8bc425295e6a389c967f6f235daca81"
+julia_version = "1.10.0"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "7afc5d29ae365b6f6a14104d85c35b010bca786366d56a13aa3542eaf5e52e64"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.i686-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "a2064c361063d43fe01b8ba16d19adaebe20800c"
+julia_version = "1.11.1"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "b487f7f7e1f840087e590b1eebd506854a6384c6354754450fda2671400c3400"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.i686-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6f0b46d51a0585c97e28acbe018a8674f7d0d8b0"
+julia_version = "1.12.0"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "020e741ef622f79125319e019e6e04bbfcb1e1bb42c682e16bf6bd24f1143772"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.i686-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "132aac9cd0f52fbe52ea799bf8fbfe4fd1774552"
+julia_version = "1.10.0"
+os = "windows"
+
+    [[libgiac_julia.download]]
+    sha256 = "09fffbc806c619347151de67380cbf611ce57ef5910b33688f61ce034383dd47"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.i686-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "8ac747ca1e22fc16f0ffb331bc3b0f89b7bb250e"
+julia_version = "1.11.1"
+os = "windows"
+
+    [[libgiac_julia.download]]
+    sha256 = "6130b85fc8108b7718ca1af1f96e24be97087e7f288e56a756109371862a8789"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.i686-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d93e486662e26e1376cebe73617a312ccad56510"
+julia_version = "1.12.0"
+os = "windows"
+
+    [[libgiac_julia.download]]
+    sha256 = "a8ad369d9181777c9837c5aac3731cd7fad9e8de0b600b404f5ca891cddb1316"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.i686-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "101e841220490bc9673cefc68cd1976dfcfa724e"
+julia_version = "1.10.0"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "ec30b62a8f2264fa2181aa21b346d28bcc307032ea2e431c428401913c924dc1"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "b2d074d0cc25dfcb65b1db7e06866631f300df33"
+julia_version = "1.11.1"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "01684733b35a8174d6cabdb519e90f0435c0307d1742fc75dcb06722c37de8dc"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "1ae9b069759fa48314857b27d1242a20ea2fa849"
+julia_version = "1.12.0"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "3a54bcda4644390f781604b1ffc22653786f837e0e8610925b2d019ca1af94cc"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+git-tree-sha1 = "ebb2830c31b599212099ad0473a9b0da695a5a7d"
+julia_version = "1.10.0"
+os = "macos"
+
+    [[libgiac_julia.download]]
+    sha256 = "2d29fccacfabdec74adc825e6eaa9bc7e3782b4b9d3155f97f94671b6bb5b9c6"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+git-tree-sha1 = "9e488932bb7bbd8ebe608e0892b0364ea45e0527"
+julia_version = "1.11.1"
+os = "macos"
+
+    [[libgiac_julia.download]]
+    sha256 = "48868a6f27dae8192b511dad13cc4e4f4b5df336ad71f87602d5c2380ff544a9"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+git-tree-sha1 = "64d0b6a2431918cb40109d69c75423d76129ba33"
+julia_version = "1.12.0"
+os = "macos"
+
+    [[libgiac_julia.download]]
+    sha256 = "40383469b7e9ea1008f41a27afe21e7cecf34220cdc71e0eec7cf027ee5a558a"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "32c997c7f0e3d819f98d3aa78039d450a419f055"
+julia_version = "1.10.0"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "71240960bc864af461433c75b187213fa6cece0dc8075576cbc6af6962c6af81"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0a7424a28f1c18b7e2594bb8b98ae03218ada2d6"
+julia_version = "1.11.1"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "be6222ae3226cd279d4874f13116518369d53224bae8ad35f306fa4edf4a5b4a"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "2b75aed441b941c3575d751edf9573c5e5db41fa"
+julia_version = "1.12.0"
+libc = "glibc"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "e2e74a7997f0cbd3a6b0b59efebe6697d70a292c3e0dc5f61115e7c510821ab6"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d8b2ebd78c1d3f07aee8e8e1427c2f4dd5174888"
+julia_version = "1.10.0"
+libc = "musl"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "e6d1b8087a5b55d591c3badfba2c2faebd07bd474ade79cc60e692d6c5982286"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "e939fa70b8f619cc6dd2eb19ac0e1192d3733117"
+julia_version = "1.11.1"
+libc = "musl"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "7c82e08434fda6a0b4eb1b61fb0265c1aa6f5aeab4c0d1141c439cb541621d61"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0690fbc269db41ca2b343356f47b0bb0f3b6a662"
+julia_version = "1.12.0"
+libc = "musl"
+os = "linux"
+
+    [[libgiac_julia.download]]
+    sha256 = "63d7bbb5b1bad02c36f68e11aae098c6e1e0772847a573947d4ad0eacaac0e44"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+git-tree-sha1 = "e813898e2c5db5cef1933ab60f0789b9e47159d1"
+julia_version = "1.10.0"
+os = "freebsd"
+
+    [[libgiac_julia.download]]
+    sha256 = "7393557e8c3abf3f42683bdb181322e9096798617da1b894a1f29fbae3eded6a"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-unknown-freebsd-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+git-tree-sha1 = "ef2d1b1432e5f035445fbdf0e6fce0458f287ce0"
+julia_version = "1.11.1"
+os = "freebsd"
+
+    [[libgiac_julia.download]]
+    sha256 = "553180ab7389267f2e41fff2593fe8acf1cb5bd704985835cdc4e3e9e359b955"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-unknown-freebsd-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+git-tree-sha1 = "538acde6f9755dd20e1818e920f3ebcac02eb042"
+julia_version = "1.12.0"
+os = "freebsd"
+
+    [[libgiac_julia.download]]
+    sha256 = "66211898a1f317ec328e75343fd7871fb12d9d3618699fbe0d21bc126703c234"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-unknown-freebsd-julia_version+1.12.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "e42db229b18f23d0c5139b60e33c795ea095a14c"
+julia_version = "1.10.0"
+os = "windows"
+
+    [[libgiac_julia.download]]
+    sha256 = "be4518697cf31e347968409ee5bb91b0644d5be6d85ea049c078c0466c2cfc96"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.10.0.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "5cf169bc87a19bc094d759de548a3a789204d923"
+julia_version = "1.11.1"
+os = "windows"
+
+    [[libgiac_julia.download]]
+    sha256 = "08c8dc134e77b514fd47d5224c8b06eb4343cd133bee0a7bc2c759e34fe02861"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.11.1.tar.gz"
+[[libgiac_julia]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "56ee1d8be2ec741555cc6a75430d358d5522bf3f"
+julia_version = "1.12.0"
+os = "windows"
+
+    [[libgiac_julia.download]]
+    sha256 = "21807bb096a717afd14b0cf646c76e99aa1afa5ce90c658102aa272682bb6397"
+    url = "https://github.com/JuliaBinaryWrappers/libgiac_julia_jll.jl/releases/download/libgiac_julia-v0.5.0+0/libgiac_julia.v0.5.0.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
